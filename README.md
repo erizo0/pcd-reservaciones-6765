@@ -19,9 +19,9 @@
 ## PCD_Equipo2026
 > **SEMILLA: 6765**
 
-Integrantes: Cruz González Erick Miguel y Escamilla Camarillo Ricardo.\n
-Tema: Reservaciones\n
-Equipo de 4 (Proyecto final).
+Integrantes: Cruz González Erick Miguel y Escamilla Camarillo Ricardo.<br>
+Tema: Reservaciones<br>
+Equipo de 4 (Proyecto final).<br>
 Integrantes:
 1. Chavero Estrada Diego Arturo
 2. Cruz González Erick Miguel
