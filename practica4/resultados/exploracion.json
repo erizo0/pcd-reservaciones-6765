@@ -1,0 +1,101 @@
+{
+  "archivo": "Reservaciones-ruido.csv",
+  "pareja": "Cruz González Erick Miguel y Escamilla Camarillo Ricardo",
+  "seed": "6765",
+  "dimensiones": {
+    "filas": 103000,
+    "columnas": 9
+  },
+  "valores_faltantes": {
+    "total": 32968,
+    "por_columna": {
+      "email": 4129,
+      "timestamp": 4144,
+      "destino": 4108,
+      "comentario_hospedaje": 4113,
+      "telefono": 4113,
+      "direccion": 4107,
+      "dias_anticipacion": 4123,
+      "precio_noche": 4131,
+      "id": 0
+    }
+  },
+  "duplicados": {
+    "n_filas_duplicadas": 3000,
+    "porcentaje": 2.91
+  },
+  "agrupacion_por_categoria": {
+    "columna": "destino",
+    "promedio_numerica_1_por_categoria": {
+      "  CDMX  ": 3376.78,
+      "  Cancun  ": 3221.65,
+      "  Guadalajara  ": 3102.31,
+      "  Los Cabos  ": 5327.46,
+      "  Merida  ": 3315.79,
+      "  Oaxaca  ": 3483.51,
+      "  Puerto Vallarta  ": 3276.53,
+      "CANCUN": 4659.35,
+      "CDMX": 3266.3,
+      "Cancun": 3306.27,
+      "GUADALAJARA": 4314.5,
+      "Guadalajara": 3395.22,
+      "LOS CABOS": 3298.18,
+      "Los Cabos": 3229.57,
+      "MERIDA": 3559.4,
+      "Merida": 3328.64,
+      "OAXACA": 2980.41,
+      "Oaxaca": 3258.9,
+      "PUERTO VALLARTA": 3016.78,
+      "Puerto Vallarta": 3136.39,
+      "cancun": 2876.54,
+      "cdmx": 3550.77,
+      "guadalajara": 2453.25,
+      "los cabos": 2869.83,
+      "merida": 3011.0,
+      "oaxaca": 4162.49,
+      "puerto vallarta": 3239.3
+    },
+    "categoria_promedio_mas_alto": {
+      "valor": "  Los Cabos  ",
+      "promedio": 5327.46
+    },
+    "categoria_promedio_mas_bajo": {
+      "valor": "guadalajara",
+      "promedio": 2453.25
+    }
+  },
+  "validacion_email": {
+    "patron_usado": "^[^@\\s]+@[^@\\s]+\\.[a-zA-Z]{2,}$",
+    "total_no_nulos": 98871,
+    "validos": 90980,
+    "invalidos": 7891,
+    "porcentaje_invalidos": 7.98,
+    "ejemplos_invalidos": [
+      "carlos.reyes53 @ live.com",
+      "andreaflores41@outlook",
+      "maria_morales42 @ outlook.com",
+      "laura_garcia20@outlook",
+      "maria.garcia27 @ hotmail.com"
+    ]
+  },
+  "validacion_telefono": {
+    "patron_usado": "^\\d{2}-\\d{4}-\\d{4}$",
+    "total_no_nulos": 98887,
+    "validos": 89014,
+    "invalidos": 9873,
+    "porcentaje_invalidos": 9.98,
+    "ejemplos_invalidos": [
+      "2627859209",
+      "+52 82-5421-6549",
+      "08-5769-2",
+      "(56) 1597-4655",
+      "+52 59-5903-0868"
+    ]
+  },
+  "comparacion_con_p2": {
+    "promedio_numerica_1_p2_python": 3277.04,
+    "promedio_numerica_1_p4_pandas": 3277.04,
+    "diferencia": 0.0,
+    "nota": "Coinciden: la P2 (Python puro) y la P4 (pandas) aplican el mismo criterio al mismo archivo, asi que pandas no cambio ningun numero, solo la cantidad de codigo."
+  }
+}
