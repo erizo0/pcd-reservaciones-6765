@@ -11,10 +11,10 @@ CLAVES_P2 = ["estadisticas_numerica_1", "promedio"]
 PATRON_EMAIL = r"^[^@\s]+@[^@\s]+\.[a-zA-Z]{2,}$"
 PATRON_TELEFONO = r"^\d{2}-\d{4}-\d{4}$"
 CARPETA_SRC = os.path.dirname(os.path.abspath(__file__))
-RAIZ = os.path.dirname(os.path.dirname(CARPETA_SRC))
-RUTA_CSV = r"C:/Users/Laptop/Documents/ESCOM/Tercer semestre/p_ex_pcd/reservaciones-ruido_100000.csv"                                         
-RUTA_P2 = r"C:/Users/Laptop/Documents/ESCOM/Tercer semestre/p_ex_pcd/analisis_python.json"                             
-RUTA_SALIDA = r"C:/Users/Laptop/Documents/ESCOM/Tercer semestre/p_ex_pcd/exploracion.json"                                      
+RAIZ = os.path.dirname(os.path.dirname(CARPETA_SRC))     
+RUTA_CSV = os.path.join(RAIZ, "datos", TEMA + "-ruido.csv")                                    
+RUTA_P2 = os.path.join(RAIZ, "practica2", "resultados", "analisis_python.json")                             
+RUTA_SALIDA = os.path.join(RAIZ, "practica4", "resultados", "exploracion.json")                                      
 
 def cargar_datos(ruta):
     df = pd.read_csv(ruta, sep="|")
