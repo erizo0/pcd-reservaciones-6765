@@ -32,6 +32,38 @@ Integrantes:
 
 ## Observaciones del profesor
 
+### Práctica 4 — evaluación (9-dic-2026)
+
+**Calificación: 98 / 100**
+
+Entregada el **8-dic-2026 a las 08:10**, dentro del plazo (la entrega cerraba el mar 8-dic), así que no lleva penalización por retraso.
+
+**Lo que destaca:** Práctica correcta: los once bloques cuadran, incluidas las dos validaciones con regex y las 27 categorías sin normalizar. También limpiaron los archivos de relleno (`ddd.txt`, `d11d1.txt`, `nummm.txt`) que arrastraban desde la P3.
+
+**Criterios cubiertos al 100 %:** Nombres exactos de los entregables; Requisitos de Git (3+ commits, rama integrada); Requisitos de código (3 funciones, pandas); `dimensiones` (separador `|` correcto); `valores_faltantes` (total y por columna); `duplicados`; `agrupacion_por_categoria` (`groupby`); `validacion_email` (regex con `.str`); `validacion_telefono` (regex con `.str`); `comparacion_con_p2`.
+
+**Observaciones:**
+
+1. Único descuento, y es el mismo tipo de detalle que en la P3: el campo `archivo` dice `"Reservaciones-ruido.csv"` con **R mayúscula**, y el archivo se llama `reservaciones-ruido.csv`. En la P3 fue el `seed`; van dos prácticas seguidas con un descuido en el encabezado.
+2. El encabezado se revisa de forma automática y por comparación literal de cadenas, así que una mayúscula cuenta como valor distinto. Lo más seguro es no teclearlo: si ya tienen la ruta en una variable, usen `os.path.basename(ruta)` y el campo sale solo y siempre bien.
+
+**Desglose:**
+
+| Criterio | Obtenido | Máximo |
+|---|:---:|:---:|
+| Nombres exactos de los entregables | 8 | 8 |
+| Requisitos de Git (3+ commits, rama integrada) | 8 | 8 |
+| Requisitos de código (3 funciones, pandas) | 12 | 12 |
+| Encabezado del JSON: archivo, pareja, seed | 4 | 6 |
+| `dimensiones` (separador `|` correcto) | 6 | 6 |
+| `valores_faltantes` (total y por columna) | 10 | 10 |
+| `duplicados` | 6 | 6 |
+| `agrupacion_por_categoria` (`groupby`) | 12 | 12 |
+| `validacion_email` (regex con `.str`) | 14 | 14 |
+| `validacion_telefono` (regex con `.str`) | 12 | 12 |
+| `comparacion_con_p2` | 6 | 6 |
+| **Total** | **98** | **100** |
+
 ### Práctica 3 — evaluación (16-nov-2026)
 
 **Calificación: 98 / 100**
